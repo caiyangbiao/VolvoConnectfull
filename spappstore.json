@@ -1,0 +1,22 @@
+{
+  "format": 1,
+  "name": "Volvo Connect Full",
+  "discoverable": true,
+  "apps": [
+    {
+      "id": "0x000000E6",
+      "name": "Volvo Connect Full",
+      "version": "0.3.1",
+      "versionCode": 4,
+      "summary": "Dashboard + fullscreen pinch CarPlay, DIM map, US weather, WEX fuel prices by grade, sort and radius. Uninstall other CarPlay apps first.",
+      "author": "Zephyre195 + nis057489, US merge",
+      "url": "packages/0x000000E6-0.3.1.zip",
+      "size": 2439563,
+      "sha256": "efa45720dc0c05bef563f831af6595390cfac67f161cef61bb06d88b3970986f",
+      "ihu": [
+        "3.2"
+      ],
+      "icon": "images/0x000000E6.png"
+    }
+  ]
+}
