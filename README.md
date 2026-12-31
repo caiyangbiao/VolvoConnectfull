@@ -25,6 +25,14 @@ affiliated with Volvo or Apple; install at your own risk.
 
 ## Changelog / 变动日记
 
+### 0.4.1 — 2026-12-31
+- Fix Chinese showing as boxes: the bundled CJK subset font was CFF-outline
+  OpenType, which the unit's old Qt/GDI cannot load; converted to TrueType
+  (glyf) outlines and added system CJK font fallbacks. Same app ID
+  `0x000000F0`, in-place upgrade, settings kept. / 修复中文乱码框框：内置
+  中文字体由 CFF 轮廓转换为 TrueType 轮廓，并增加系统中文字体回退；
+  同 app ID 原地升级，设置保留。
+
 ### 0.4.0 — 2026-12-31
 - New app ID `0x000000F0` (checked unused across the SPAppstore ecosystem);
   installs as a separate app — uninstall the old version first, settings do
