@@ -8,7 +8,7 @@ WEX Connect with grade choice (Regular / Midgrade / Premium / Diesel),
 price/distance sorting and 3 / 5 / 10 / 15 mile radius.
 
 Install: open **Homebrew** in the car, then **Repositories**, **Add repository**,
-and type this repository's name (`caiyangbiao/VolvoConnectFull`). Uninstall other CarPlay apps
+and type this repository's name (`caiyangbiao/VolvoConnectfull`). Uninstall other CarPlay apps
 first — only one can run. Unofficial software, not affiliated with Volvo or
 Apple; install at your own risk.
 
