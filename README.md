@@ -24,7 +24,14 @@ other CarPlay apps first — only one can run. Unofficial software, not
 affiliated with Volvo or Apple; install at your own risk.
 
 
-## Volvo Connect S (0.5.1S) — second package, klusekP core
+## Volvo Connect S — moved to its own repo
+
+Volvo Connect S (klusekP/SensusCarPlay core) now lives in
+[caiyangbiao/VolvoConnectS](https://github.com/caiyangbiao/VolvoConnectS) —
+add that repository in Homebrew to install S. This repo ships Full only.
+S 版已迁至独立 repo caiyangbiao/VolvoConnectS，本 repo 只发布 Full。
+
+## Volvo Connect S (0.5.1S) — history
 
 From 0.5.1 this repository ships **two packages in every release**:
 

@@ -17,21 +17,6 @@
         "3.2"
       ],
       "icon": "images/0x000000F0.png"
-    },
-    {
-      "id": "0x000000F1",
-      "name": "Volvo Connect S",
-      "version": "0.5.1S",
-      "versionCode": 1,
-      "summary": "CarPlay receiver core from klusekP/SensusCarPlay: full centre screen + DIM map, pinch-to-zoom. IHU 3.2, wired, beta. Uninstall other CarPlay apps first.",
-      "author": "klusekP (SensusCarPlay), Volvo Connect S build",
-      "url": "packages/0x000000F1-0.5.1S.zip",
-      "size": 395056,
-      "sha256": "b46f4ac46467252ac4401c698c5c15eaeb9194bab1843f64f20fb36f3c5d2f38",
-      "ihu": [
-        "3.2"
-      ],
-      "icon": "images/0x000000F1.png"
     }
   ]
 }

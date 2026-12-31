@@ -1,6 +1,5 @@
-# Upstream commits merged (2026-12-31) — dual package: Full + S
-Zephyre195/lysviewv2.0 811669f  # Lysview 2.1.0 checked; DIM removal rejected, no code taken
-nis057489/Sensus_Fullscreen_Carplay a12ed15  # CarPlay Full 0.8.1 (Full)
-nis057489/Sensus-CarPlay-Core 378594a  # rewritten core merged into src/carplay-core/core (+local carplay_resize_to patch)
-klusekP/SensusCarPlay-Source 2f72a7c  # SensusCarPlay 1.0.20-beta core for Volvo Connect S 0.5.1S (ID 0x000000F1)
-# Every release: build BOTH packages (0.x.y Full + 0.x.yS), one GitHub release, notes credit all three upstreams.
+# Volvo Connect Full upstreams (2026-12-31)
+Zephyre195/lysviewv2.0 811669f
+nis057489/Sensus_Fullscreen_Carplay a12ed15
+nis057489/Sensus-CarPlay-Core 378594a
+# Dual-repo: Full here (0.x.y), S in caiyangbiao/VolvoConnectS (0.x.yS, klusekP core), same version numbers, separate releases.
