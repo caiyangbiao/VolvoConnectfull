@@ -1,5 +1,15 @@
 # Volvo Connect Full
 
+> **⚠️ 0.5.x withdrawn (2026-12-31):** 0.5.0/0.5.1 do not work and have been
+> removed. Current version is **0.4.1**. Homebrew will not downgrade an
+> installed 0.5.1 — uninstall Volvo Connect Full in Homebrew first, then
+> install 0.4.1 from this repository.
+>
+> **⚠️ 0.5.x 已下架（2026-12-31）：** 0.5.0/0.5.1 不能用，已移除。当前版本
+> 为 **0.4.1**。Homebrew 不会降级已装的 0.5.1——请先在 Homebrew 里卸载
+> Volvo Connect Full，再从本 repo 安装 0.4.1。
+
+
 A Homebrew repository for Volvo Sensus IHU 3.2 head units.
 
 **Volvo Connect Full is a merged, localized version of two open-source apps:
