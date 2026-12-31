@@ -1,13 +1,13 @@
 # Volvo Connect Full
 
-> **⚠️ 0.5.x withdrawn (2026-12-31):** 0.5.0/0.5.1 do not work and have been
-> removed. Current version is **0.4.1**. Homebrew will not downgrade an
-> installed 0.5.1 — uninstall Volvo Connect Full in Homebrew first, then
-> install 0.4.1 from this repository.
+> **⚠️ 0.5.x withdrawn (2026-12-31):** 0.5.0/0.5.1 do not work (black
+> CarPlay tile) and have been removed. Current version is **0.4.2** —
+> 0.4.1 with only the CarPlay core updated; the Vehicle Status page is
+> not included. 0.4.2 upgrades over both 0.4.1 and the withdrawn 0.5.1.
 >
-> **⚠️ 0.5.x 已下架（2026-12-31）：** 0.5.0/0.5.1 不能用，已移除。当前版本
-> 为 **0.4.1**。Homebrew 不会降级已装的 0.5.1——请先在 Homebrew 里卸载
-> Volvo Connect Full，再从本 repo 安装 0.4.1。
+> **⚠️ 0.5.x 已下架（2026-12-31）：** 0.5.0/0.5.1 不能用（CarPlay tile
+> 黑屏），已移除。当前版本为 **0.4.2**——0.4.1 只更新 CarPlay 内核，
+> 不含车况总览页。0.4.2 可直接覆盖 0.4.1 和已下架的 0.5.1。
 
 
 A Homebrew repository for Volvo Sensus IHU 3.2 head units.
@@ -70,7 +70,20 @@ app; settings do not carry over.
 
 ## Changelog / 变动日记
 
-### 0.5.1 / 0.5.1S — 2026-12-31
+### 0.4.2 — 2026-12-31
+- CarPlay core only: based on 0.4.1, updated to nis057489's rewritten
+  CarPlay Core (Sensus-CarPlay-Core @ 378594a, CarPlay Full 0.8.1): DIM
+  map fixes (0F5D5C05, wireless adapters), two-finger zoom without slide,
+  long-swipe fix, ~6 ms faster decode. Our size choice (full / car's own,
+  remembered) ported. QML and everything else unchanged from 0.4.1; the
+  0.5.0 Vehicle Status page is NOT included (0.5.x withdrawn, black tile).
+  Credits: nis057489 (core), Zephyre195 (Lysview shell).
+  / 只更新 CarPlay 内核：以 0.4.1 为底，更新到 nis057489 重写版
+  CarPlay Core（DIM 修复、双指缩放去滑动、长滑修复、解码更快）。
+  QML 与其他功能与 0.4.1 完全一致；不含 0.5.0 车况总览页
+  （0.5.x 已下架，tile 黑屏）。感谢 nis057489 与 Zephyre195。
+
+### 0.5.1 / 0.5.1S — 2026-12-31 (withdrawn / 已下架)
 - NEW: Volvo Connect S 0.5.1S (new app ID `0x000000F1`), CarPlay core from
   klusekP/SensusCarPlay @ 2f72a7c (1.0.20-beta): independent receiver, DIM
   map, pinch-to-zoom, IHU 3.2 wired beta. Credit: klusekP.
