@@ -6,13 +6,13 @@
     {
       "id": "0x000000F0",
       "name": "Volvo Connect Full",
-      "version": "0.4.1",
-      "versionCode": 6,
+      "version": "0.4.2",
+      "versionCode": 9,
       "summary": "Merged localized CarPlay Full + Lysview: dashboard, pinch CarPlay, DIM map, US weather, WEX fuel, EN/中文, day/night. Uninstall other CarPlay apps first.",
       "author": "Zephyre195 + nis057489, US merge",
-      "url": "packages/0x000000F0-0.4.1.zip",
-      "size": 2533184,
-      "sha256": "f03574b3195fa65ced7c5885373fff9e52a9924b7e519a35da05ffc0fd127e5d",
+      "url": "packages/0x000000F0-0.4.2.zip",
+      "size": 2531503,
+      "sha256": "15cd8ffb4c383926a2b0d708c5b4949531cbd937a305fe5f2d86717593c261fb",
       "ihu": [
         "3.2"
       ],
